@@ -1,0 +1,5 @@
+git status
+mkdir yishai
+touch yishai/names.txt
+each yair >> yishai/names.txt
+
