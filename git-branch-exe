@@ -3,3 +3,6 @@ mkdir yishai
 touch yishai/names.txt
 each yair >> yishai/names.txt
 
+2:
+touch new.txt
+rm new.txt
